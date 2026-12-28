@@ -79,7 +79,6 @@ The outputs shown in the notebooks come from the authors' own runs on PU2756. Th
 
 - Pictures that show scans or lesion masks are left out, because the dataset is not redistributed. This also applies to the average-mask plot in notebook 03.
 - Notebook 12 has no saved output, because its output shows scans and patient identifiers. Its counts are in [`12_summary.csv`](results/12_duplicate_images/12_summary.csv).
-- Notebook 08b has no saved output yet. Its result files are in [`results/08b_five_seeds_all_networks/`](results/README.md).
 - Download messages, software warnings and the lines printed by removed code are left out.
 - Notebook 00 worked through one model at a time, so its outputs show the last execution of each step together with the combined results. Steps 1 and 3 have no saved output, because their printed summary was shortened afterwards.
 
