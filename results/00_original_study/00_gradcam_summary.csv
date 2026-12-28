@@ -1,0 +1,5 @@
+method,subset,n,pointing_game_accuracy,mean_lesion_energy_ratio,mean_top20_iou
+Consistency,all_predictions,2755,0.262795,0.160590,0.154786
+Consistency,correct_predictions,1735,0.297983,0.183071,0.176446
+ERM,all_predictions,2755,0.197459,0.130456,0.120761
+ERM,correct_predictions,1691,0.235364,0.149660,0.139110

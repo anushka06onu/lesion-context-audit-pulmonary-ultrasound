@@ -10,9 +10,9 @@ The study trains three ResNet-18 configurations on the PU2756 pulmonary ultrasou
 
 ## Main findings
 
-- The audited models rank patients only modestly above chance (AUROC about 0.63 to 0.65). Retrained models and other architectures stayed between 0.62 and 0.68.
+- The models of the primary run (seed 2026) rank patients only modestly above chance (AUROC about 0.63 to 0.65). Retrained models and other architectures stayed between 0.62 and 0.68.
 - One training run suggested that Consistency raises calibration error. Five seeds did not support this: mean ECE was 0.067 for ERM and 0.068 for Consistency.
-- With the original starting weights, Consistency placed more Grad-CAM peaks inside the lesion than ERM in all five seeds. The gain was absent with other ImageNet weights in ResNet-18, DenseNet-121 (three seeds) and EfficientNet-B0 (one seed).
+- With the original (`timm`) starting weights, Consistency placed more Grad-CAM peaks inside the lesion than ERM in all five seeds. The gain was absent with other ImageNet weights in ResNet-18, DenseNet-121 (three seeds) and EfficientNet-B0 (one seed).
 - When the ultrasound field was estimated without lesion masks, the Consistency gain was smaller (two of three seeds). The masking result remained.
 - An average lesion mask from other folds, which ignores the image, hit the lesion in 61.85% of patients. That is more than any trained model.
 - PU2756 has no exact duplicate files. Of 37 similar image pairs, one shows the same image under two patient identifiers, in the same test fold but with opposite labels. Leaving both records out, without retraining, changed no model score in Tables II and IV to VIII by more than 0.001.
@@ -21,7 +21,7 @@ The study trains three ResNet-18 configurations on the PU2756 pulmonary ultrasou
 
 ```text
 notebooks/
-  1_original_study/   Data preparation, training of the 15 audited models, masking and Grad-CAM
+  1_original_study/   Data preparation, training of the 15 models of the primary run, masking and Grad-CAM
   2_revision/         Analyses and training runs added in response to peer review
 results/              Summary tables and Fig. 2, sorted by notebook
 requirements.txt      Python packages
@@ -41,7 +41,7 @@ LICENSE               MIT licence for the code
 | 6 | Training and evaluation of DualView | Tables II, IV and V |
 | 7 | Calibration | Table II |
 | 8 | Masking controls | Table VI |
-| 9 | Grad-CAM agreement with the lesion masks | Table VII |
+| 9 | Grad-CAM agreement with the lesion masks, also among correctly classified cases | Table VII, Section IV-C |
 
 ## Revision
 
@@ -49,7 +49,7 @@ The revision notebooks read the models and predictions of the original study. Th
 
 | Notebook | Content | Paper |
 |---|---|---|
-| [`01_reproduce_paper_tables`](notebooks/2_revision/01_reproduce_paper_tables.ipynb) | Full-image scores, paired intervals, AUROC by image view, and the reliability diagram with bin counts | Tables II, IV and V, Fig. 2 |
+| [`01_reproduce_paper_tables`](notebooks/2_revision/01_reproduce_paper_tables.ipynb) | Full-image scores, paired intervals, AUROC by image view, the reliability diagram with bin counts, the McNemar test and the Wilcoxon tests | Tables II, IV and V, Fig. 2, Sections IV-A and IV-B |
 | [`02_dualview_gradcam`](notebooks/2_revision/02_dualview_gradcam.ipynb) | Grad-CAM for all three methods | Table VII |
 | [`03_spatial_baselines`](notebooks/2_revision/03_spatial_baselines.ipynb) | Baseline maps that ignore the image: uniform, centred Gaussian, average lesion mask | Table VII |
 | [`04_translated_mask_control`](notebooks/2_revision/04_translated_mask_control.ipynb) | Translated-mask control placed inside the ultrasound field | Section IV-B |
@@ -78,6 +78,7 @@ The outputs shown in the notebooks come from the authors' own runs on PU2756. Th
 
 - Pictures that show scans or lesion masks are left out, because the dataset is not redistributed. This also applies to the average-mask plot in notebook 03.
 - Notebook 12 has no saved output, because its output shows scans and patient identifiers. Its counts are in [`12_summary.csv`](results/12_duplicate_images/12_summary.csv).
+- The MCC cell of notebook 01 was added after the run and has no saved output. Its values in [`01_mcc.csv`](results/01_full_image_scores/01_mcc.csv) were calculated from the saved sensitivity and specificity.
 - Download messages, software warnings and the lines printed by removed code are left out.
 - Notebook 00 worked through one model at a time, so its outputs show the last execution of each step together with the combined results. Steps 1 and 3 have no saved output, because their printed summary was shortened afterwards.
 

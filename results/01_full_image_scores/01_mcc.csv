@@ -1,0 +1,4 @@
+method,true_positive,false_negative,true_negative,false_positive,mcc
+ERM,1183,572,513,488,0.1836431491526086
+DualView,1177,578,537,464,0.2029473622526358
+Consistency,1206,549,530,471,0.21347010919675788

@@ -6,13 +6,14 @@ Patient-level predictions and dataset images are not included. The notebooks rec
 
 ## `00_original_study/`
 
-Original study, steps 7 to 9 of notebook 00. The files hold the values printed by the original run, with six decimals.
+Original study (the primary run), steps 7 to 9 of notebook 00. The files hold the values printed by the original run, with six decimals.
 
 | File | Supports |
 |---|---|
 | [`00_calibration.csv`](00_original_study/00_calibration.csv) | ECE and Brier score in Table II |
 | [`00_masking_controls.csv`](00_original_study/00_masking_controls.csv) | Table VI |
 | [`00_gradcam_consistency_minus_erm.csv`](00_original_study/00_gradcam_consistency_minus_erm.csv) | Consistency and ERM scores in Table VII, and their difference |
+| [`00_gradcam_summary.csv`](00_original_study/00_gradcam_summary.csv) | Peak hit among correctly classified cases, Section IV-C |
 
 ## `01_full_image_scores/`
 
@@ -20,10 +21,13 @@ Notebook 01.
 
 | File | Supports |
 |---|---|
-| [`01_full_image_scores.csv`](01_full_image_scores/01_full_image_scores.csv) | Table II; accuracy, sensitivity and specificity in Table III and the text |
+| [`01_full_image_scores.csv`](01_full_image_scores/01_full_image_scores.csv) | Table II except MCC; accuracy in Table III, sensitivity and specificity in the text |
+| [`01_mcc.csv`](01_full_image_scores/01_mcc.csv) | MCC in Table II, calculated from the sensitivity and specificity in `01_full_image_scores.csv` |
 | [`01_paired_differences.csv`](01_full_image_scores/01_paired_differences.csv) | Table IV and the DualView minus ERM differences in Section IV-A |
 | [`01_fold_auroc.csv`](01_full_image_scores/01_fold_auroc.csv) | Fold ranges in Section IV-A |
 | [`01_view_auroc.csv`](01_full_image_scores/01_view_auroc.csv) | Table V |
+| [`01_mcnemar.csv`](01_full_image_scores/01_mcnemar.csv) | McNemar test in Section IV-A, as printed by the notebook |
+| [`01_wilcoxon_holm.csv`](01_full_image_scores/01_wilcoxon_holm.csv) | Wilcoxon tests with Holm adjustment in Section IV-B |
 | [`01_reliability_bin_counts.csv`](01_full_image_scores/01_reliability_bin_counts.csv) | Bin counts in Fig. 2 |
 | [`reliability.pdf`](01_full_image_scores/reliability.pdf) | Fig. 2 |
 
@@ -65,7 +69,7 @@ Notebooks 05 and 05b.
 | [`05b_seed_metrics.csv`](05_five_seeds/05b_seed_metrics.csv) | Every seed, for both sets of ResNet-18 starting weights |
 | [`05b_seed_mean_sd.csv`](05_five_seeds/05b_seed_mean_sd.csv) | Means and SDs in Table VIII |
 | [`05b_seed_differences.csv`](05_five_seeds/05b_seed_differences.csv) | Seed counts in Table VIII and SDs in Sections IV-D and V |
-| [`05b_seed2026_beside_original.csv`](05_five_seeds/05b_seed2026_beside_original.csv) | Audited run beside the retrained seed 2026, Section IV-D |
+| [`05b_seed2026_beside_original.csv`](05_five_seeds/05b_seed2026_beside_original.csv) | Primary run beside the retrained seed 2026, Section IV-D |
 
 ## `06_densenet121/`
 
@@ -92,7 +96,7 @@ Notebook 09.
 | File | Supports |
 |---|---|
 | [`09_field_agreement.csv`](09_field_without_annotations/09_field_agreement.csv) | First rule, Sections III-B and IV-B: agreement with the original field. This rule chose the wrong region in 750 of 2,755 patients, often the scanner control panel |
-| [`09_field_view_auroc.csv`](09_field_without_annotations/09_field_view_auroc.csv) | First rule, Section IV-B: the audited models on the new field view |
+| [`09_field_view_auroc.csv`](09_field_without_annotations/09_field_view_auroc.csv) | First rule, Section IV-B: the primary-run models on the new field view |
 
 ## `09b_revised_field_rule/`
 
@@ -101,7 +105,7 @@ Notebook 09b.
 | File | Supports |
 |---|---|
 | [`09b_field_agreement.csv`](09b_revised_field_rule/09b_field_agreement.csv) | Sections III-B and IV-B: agreement of both rules with the original field |
-| [`09b_field_view_auroc.csv`](09b_revised_field_rule/09b_field_view_auroc.csv) | Section IV-B: the audited models on the field view under each rule |
+| [`09b_field_view_auroc.csv`](09b_revised_field_rule/09b_field_view_auroc.csv) | Section IV-B: the primary-run models on the field view under each rule |
 | [`09b_control_summary.csv`](09b_revised_field_rule/09b_control_summary.csv) | Section IV-B: field-restricted control under the revised rule. The original field gives 2,042 patients here and 2,064 in notebook 04, because this notebook rebuilds the field from the full-size images |
 
 ## `10_training_without_annotations/`
@@ -127,7 +131,7 @@ Notebooks 12 and 13.
 - **Metrics:** `pointing_game` is the peak hit, `lesion_energy_ratio` is the lesion energy, and `top20_iou` is the IoU.
 - **Image views:** `interface_suppressed` is the primary field and `interface_only` is the area outside it.
 - **Intervals:** `ci_low` and `ci_high` are paired 95% bootstrap limits over patients. They do not include variation between training runs.
-- **Starting weights:** `timm a1_in1k (original code)` is the set used by the audited models. `torchvision IMAGENET1K_V1 (notebook 05)` is the second set.
+- **Starting weights:** `timm a1_in1k (original code)` is the set used by the primary run (timm weights in the paper). `torchvision IMAGENET1K_V1 (notebook 05)` is the second set.
 - **Rounding:** the paper takes each difference between scores rounded to four decimals, so its last digit can differ from these files by one.
 
 ## Not in this folder
