@@ -1,0 +1,271 @@
+architecture,seed,method,metric,value
+EfficientNet-B0,2026,ERM,AUROC,0.6377437377437377
+EfficientNet-B0,2026,ERM,AUPRC,0.7305593718058564
+EfficientNet-B0,2026,ERM,Macro-F1,0.6089216439923486
+EfficientNet-B0,2026,ERM,Balanced accuracy,0.6116106116106117
+EfficientNet-B0,2026,ERM,Brier score,0.24966627545510528
+EfficientNet-B0,2026,ERM,Confidence ECE,0.11840829552677078
+EfficientNet-B0,2026,ERM,pointing_game,0.46243194192377496
+EfficientNet-B0,2026,ERM,lesion_energy_ratio,0.21522452632990988
+EfficientNet-B0,2026,ERM,top20_iou,0.2069023307302184
+EfficientNet-B0,2026,DualView,AUROC,0.6414722030106645
+EfficientNet-B0,2026,DualView,AUPRC,0.7339841823108418
+EfficientNet-B0,2026,DualView,Macro-F1,0.6009729541900735
+EfficientNet-B0,2026,DualView,Balanced accuracy,0.6062160062160062
+EfficientNet-B0,2026,DualView,Brier score,0.2507145811739164
+EfficientNet-B0,2026,DualView,Confidence ECE,0.11666525030792455
+EfficientNet-B0,2026,DualView,pointing_game,0.44065335753176044
+EfficientNet-B0,2026,DualView,lesion_energy_ratio,0.20588588139589822
+EfficientNet-B0,2026,DualView,top20_iou,0.19839065278251009
+EfficientNet-B0,2026,Consistency,AUROC,0.6487461256692026
+EfficientNet-B0,2026,Consistency,AUPRC,0.7431161524269525
+EfficientNet-B0,2026,Consistency,Macro-F1,0.5963573861855407
+EfficientNet-B0,2026,Consistency,Balanced accuracy,0.6016539016539016
+EfficientNet-B0,2026,Consistency,Brier score,0.2388884396043537
+EfficientNet-B0,2026,Consistency,Confidence ECE,0.084194912085212
+EfficientNet-B0,2026,Consistency,pointing_game,0.4297640653357532
+EfficientNet-B0,2026,Consistency,lesion_energy_ratio,0.19835340745351548
+EfficientNet-B0,2026,Consistency,top20_iou,0.19354401033854104
+EfficientNet-B0,2027,ERM,AUROC,0.6216840139917063
+EfficientNet-B0,2027,ERM,AUPRC,0.7242929881451186
+EfficientNet-B0,2027,ERM,Macro-F1,0.5860647355378241
+EfficientNet-B0,2027,ERM,Balanced accuracy,0.5872090872090872
+EfficientNet-B0,2027,ERM,Brier score,0.2635670883177334
+EfficientNet-B0,2027,ERM,Confidence ECE,0.16215014693000684
+EfficientNet-B0,2027,ERM,pointing_game,0.4381125226860254
+EfficientNet-B0,2027,ERM,lesion_energy_ratio,0.2143455363665404
+EfficientNet-B0,2027,ERM,top20_iou,0.19833459056486794
+EfficientNet-B0,2027,DualView,AUROC,0.6285022669638054
+EfficientNet-B0,2027,DualView,AUPRC,0.7239468858112281
+EfficientNet-B0,2027,DualView,Macro-F1,0.5949438710064716
+EfficientNet-B0,2027,DualView,Balanced accuracy,0.5997964997964997
+EfficientNet-B0,2027,DualView,Brier score,0.2543492190993605
+EfficientNet-B0,2027,DualView,Confidence ECE,0.11685169362616024
+EfficientNet-B0,2027,DualView,pointing_game,0.385480943738657
+EfficientNet-B0,2027,DualView,lesion_energy_ratio,0.18931483317747672
+EfficientNet-B0,2027,DualView,top20_iou,0.1819956550633992
+EfficientNet-B0,2027,Consistency,AUROC,0.6310168464014618
+EfficientNet-B0,2027,Consistency,AUPRC,0.7344454293464182
+EfficientNet-B0,2027,Consistency,Macro-F1,0.5936273119498553
+EfficientNet-B0,2027,Consistency,Balanced accuracy,0.5965700965700966
+EfficientNet-B0,2027,Consistency,Brier score,0.25442552619046205
+EfficientNet-B0,2027,Consistency,Confidence ECE,0.13521065420496586
+EfficientNet-B0,2027,Consistency,pointing_game,0.38656987295825773
+EfficientNet-B0,2027,Consistency,lesion_energy_ratio,0.1908929081079841
+EfficientNet-B0,2027,Consistency,top20_iou,0.18196551816566964
+EfficientNet-B0,2028,ERM,AUROC,0.6483949099333715
+EfficientNet-B0,2028,ERM,AUPRC,0.7480609258048012
+EfficientNet-B0,2028,ERM,Macro-F1,0.6057343121341465
+EfficientNet-B0,2028,ERM,Balanced accuracy,0.609050209050209
+EfficientNet-B0,2028,ERM,Brier score,0.23699486788874613
+EfficientNet-B0,2028,ERM,Confidence ECE,0.08771720357002895
+EfficientNet-B0,2028,ERM,pointing_game,0.3647912885662432
+EfficientNet-B0,2028,ERM,lesion_energy_ratio,0.17473941479387506
+EfficientNet-B0,2028,ERM,top20_iou,0.18123293753369554
+EfficientNet-B0,2028,DualView,AUROC,0.6336546644238952
+EfficientNet-B0,2028,DualView,AUPRC,0.733994457009482
+EfficientNet-B0,2028,DualView,Macro-F1,0.5763345566814372
+EfficientNet-B0,2028,DualView,Balanced accuracy,0.5901653901653902
+EfficientNet-B0,2028,DualView,Brier score,0.2560408947637152
+EfficientNet-B0,2028,DualView,Confidence ECE,0.13025598049829454
+EfficientNet-B0,2028,DualView,pointing_game,0.34228675136116155
+EfficientNet-B0,2028,DualView,lesion_energy_ratio,0.16446935751118588
+EfficientNet-B0,2028,DualView,top20_iou,0.16788476179122827
+EfficientNet-B0,2028,Consistency,AUROC,0.6283667899052514
+EfficientNet-B0,2028,Consistency,AUPRC,0.7368525658437535
+EfficientNet-B0,2028,Consistency,Macro-F1,0.5838851839455227
+EfficientNet-B0,2028,Consistency,Balanced accuracy,0.5881710881710882
+EfficientNet-B0,2028,Consistency,Brier score,0.25952385814417817
+EfficientNet-B0,2028,Consistency,Confidence ECE,0.14621880020601222
+EfficientNet-B0,2028,Consistency,pointing_game,0.3811252268602541
+EfficientNet-B0,2028,Consistency,lesion_energy_ratio,0.18180661542463109
+EfficientNet-B0,2028,Consistency,top20_iou,0.18252929169461918
+EfficientNet-B0,2029,ERM,AUROC,0.6366118212272058
+EfficientNet-B0,2029,ERM,AUPRC,0.7387774291344751
+EfficientNet-B0,2029,ERM,Macro-F1,0.6004534118740726
+EfficientNet-B0,2029,ERM,Balanced accuracy,0.602982202982203
+EfficientNet-B0,2029,ERM,Brier score,0.2707986503898223
+EfficientNet-B0,2029,ERM,Confidence ECE,0.18873912495875805
+EfficientNet-B0,2029,ERM,pointing_game,0.4421052631578947
+EfficientNet-B0,2029,ERM,lesion_energy_ratio,0.2194157659155811
+EfficientNet-B0,2029,ERM,top20_iou,0.1987213208514718
+EfficientNet-B0,2029,DualView,AUROC,0.6295803911188527
+EfficientNet-B0,2029,DualView,AUPRC,0.7344934646544461
+EfficientNet-B0,2029,DualView,Macro-F1,0.5938279572389942
+EfficientNet-B0,2029,DualView,Balanced accuracy,0.5982239982239983
+EfficientNet-B0,2029,DualView,Brier score,0.2802611058368532
+EfficientNet-B0,2029,DualView,Confidence ECE,0.18306246125654035
+EfficientNet-B0,2029,DualView,pointing_game,0.41705989110707803
+EfficientNet-B0,2029,DualView,lesion_energy_ratio,0.20913861703797404
+EfficientNet-B0,2029,DualView,top20_iou,0.19073974435765506
+EfficientNet-B0,2029,Consistency,AUROC,0.6253894253894254
+EfficientNet-B0,2029,Consistency,AUPRC,0.7289328220025926
+EfficientNet-B0,2029,Consistency,Macro-F1,0.5853886625519422
+EfficientNet-B0,2029,Consistency,Balanced accuracy,0.5955599955599955
+EfficientNet-B0,2029,Consistency,Brier score,0.25793193376806844
+EfficientNet-B0,2029,Consistency,Confidence ECE,0.1095199473066218
+EfficientNet-B0,2029,Consistency,pointing_game,0.3956442831215971
+EfficientNet-B0,2029,Consistency,lesion_energy_ratio,0.1765107123733009
+EfficientNet-B0,2029,Consistency,top20_iou,0.17385666043104148
+EfficientNet-B0,2030,ERM,AUROC,0.653460784230015
+EfficientNet-B0,2030,ERM,AUPRC,0.7570842955791659
+EfficientNet-B0,2030,ERM,Macro-F1,0.5979819385220599
+EfficientNet-B0,2030,ERM,Balanced accuracy,0.5972323972323972
+EfficientNet-B0,2030,ERM,Brier score,0.25791574923541366
+EfficientNet-B0,2030,ERM,Confidence ECE,0.17024608332592805
+EfficientNet-B0,2030,ERM,pointing_game,0.4116152450090744
+EfficientNet-B0,2030,ERM,lesion_energy_ratio,0.2060502307167536
+EfficientNet-B0,2030,ERM,top20_iou,0.19665144179747843
+EfficientNet-B0,2030,DualView,AUROC,0.6376190760806145
+EfficientNet-B0,2030,DualView,AUPRC,0.7378708840149245
+EfficientNet-B0,2030,DualView,Macro-F1,0.5991373706380987
+EfficientNet-B0,2030,DualView,Balanced accuracy,0.6103230103230104
+EfficientNet-B0,2030,DualView,Brier score,0.26381320967430366
+EfficientNet-B0,2030,DualView,Confidence ECE,0.139275119612343
+EfficientNet-B0,2030,DualView,pointing_game,0.43157894736842106
+EfficientNet-B0,2030,DualView,lesion_energy_ratio,0.19933925571777208
+EfficientNet-B0,2030,DualView,top20_iou,0.19054739303634013
+EfficientNet-B0,2030,Consistency,AUROC,0.6377667916129455
+EfficientNet-B0,2030,Consistency,AUPRC,0.7410382435838134
+EfficientNet-B0,2030,Consistency,Macro-F1,0.5964652085801563
+EfficientNet-B0,2030,Consistency,Balanced accuracy,0.6013653013653013
+EfficientNet-B0,2030,Consistency,Brier score,0.25976219193464695
+EfficientNet-B0,2030,Consistency,Confidence ECE,0.15095689281718072
+EfficientNet-B0,2030,Consistency,pointing_game,0.43448275862068964
+EfficientNet-B0,2030,Consistency,lesion_energy_ratio,0.20450674472076827
+EfficientNet-B0,2030,Consistency,top20_iou,0.1948595596467866
+DenseNet-121,2026,ERM,AUROC,0.6417750340827264
+DenseNet-121,2026,ERM,AUPRC,0.7373962419648787
+DenseNet-121,2026,ERM,Macro-F1,0.6083155563522563
+DenseNet-121,2026,ERM,Balanced accuracy,0.607936507936508
+DenseNet-121,2026,ERM,Brier score,0.2568861878146427
+DenseNet-121,2026,ERM,Confidence ECE,0.14105868233186822
+DenseNet-121,2026,ERM,pointing_game,0.3938294010889292
+DenseNet-121,2026,ERM,lesion_energy_ratio,0.14716486479360594
+DenseNet-121,2026,ERM,top20_iou,0.185464650383947
+DenseNet-121,2026,DualView,AUROC,0.6638390099928562
+DenseNet-121,2026,DualView,AUPRC,0.755821067276506
+DenseNet-121,2026,DualView,Macro-F1,0.6176650259144034
+DenseNet-121,2026,DualView,Balanced accuracy,0.6197321197321197
+DenseNet-121,2026,DualView,Brier score,0.2401742001665102
+DenseNet-121,2026,DualView,Confidence ECE,0.09875032136427446
+DenseNet-121,2026,DualView,pointing_game,0.2896551724137931
+DenseNet-121,2026,DualView,lesion_energy_ratio,0.12802141672161088
+DenseNet-121,2026,DualView,top20_iou,0.16524144708642058
+DenseNet-121,2026,Consistency,AUROC,0.6570933340164109
+DenseNet-121,2026,Consistency,AUPRC,0.7573039020349243
+DenseNet-121,2026,Consistency,Macro-F1,0.6131967599632804
+DenseNet-121,2026,Consistency,Balanced accuracy,0.6161764161764162
+DenseNet-121,2026,Consistency,Brier score,0.23487542582359103
+DenseNet-121,2026,Consistency,Confidence ECE,0.07736026494557324
+DenseNet-121,2026,Consistency,pointing_game,0.2863883847549909
+DenseNet-121,2026,Consistency,lesion_energy_ratio,0.12675112941392852
+DenseNet-121,2026,Consistency,top20_iou,0.15958723762529242
+DenseNet-121,2027,ERM,AUROC,0.6346701731317116
+DenseNet-121,2027,ERM,AUPRC,0.7209832217012015
+DenseNet-121,2027,ERM,Macro-F1,0.6071722470092312
+DenseNet-121,2027,ERM,Balanced accuracy,0.6063603063603064
+DenseNet-121,2027,ERM,Brier score,0.26004105036749897
+DenseNet-121,2027,ERM,Confidence ECE,0.16047390870911848
+DenseNet-121,2027,ERM,pointing_game,0.3666061705989111
+DenseNet-121,2027,ERM,lesion_energy_ratio,0.15602451184571053
+DenseNet-121,2027,ERM,top20_iou,0.1768986633869107
+DenseNet-121,2027,DualView,AUROC,0.6425198732891041
+DenseNet-121,2027,DualView,AUPRC,0.748205516602896
+DenseNet-121,2027,DualView,Macro-F1,0.6020347832414634
+DenseNet-121,2027,DualView,Balanced accuracy,0.6021682021682022
+DenseNet-121,2027,DualView,Brier score,0.2573412108754741
+DenseNet-121,2027,DualView,Confidence ECE,0.1450728697931671
+DenseNet-121,2027,DualView,pointing_game,0.31651542649727765
+DenseNet-121,2027,DualView,lesion_energy_ratio,0.15466984998513755
+DenseNet-121,2027,DualView,top20_iou,0.17908712934320808
+DenseNet-121,2027,Consistency,AUROC,0.6710434864281019
+DenseNet-121,2027,Consistency,AUPRC,0.7665984702513433
+DenseNet-121,2027,Consistency,Macro-F1,0.6250651962069987
+DenseNet-121,2027,Consistency,Balanced accuracy,0.6252007252007252
+DenseNet-121,2027,Consistency,Brier score,0.22927511584792104
+DenseNet-121,2027,Consistency,Confidence ECE,0.07479313323476061
+DenseNet-121,2027,Consistency,pointing_game,0.30707803992740473
+DenseNet-121,2027,Consistency,lesion_energy_ratio,0.1479949998684409
+DenseNet-121,2027,Consistency,top20_iou,0.17194422806713386
+DenseNet-121,2028,ERM,AUROC,0.6452029452029452
+DenseNet-121,2028,ERM,AUPRC,0.7380970749966794
+DenseNet-121,2028,ERM,Macro-F1,0.6103332837258402
+DenseNet-121,2028,ERM,Balanced accuracy,0.6098605098605099
+DenseNet-121,2028,ERM,Brier score,0.24205352203275904
+DenseNet-121,2028,ERM,Confidence ECE,0.11170974024328731
+DenseNet-121,2028,ERM,pointing_game,0.3509981851179673
+DenseNet-121,2028,ERM,lesion_energy_ratio,0.14634989505896406
+DenseNet-121,2028,ERM,top20_iou,0.18250629327081455
+DenseNet-121,2028,DualView,AUROC,0.6650998574075497
+DenseNet-121,2028,DualView,AUPRC,0.7588790953706361
+DenseNet-121,2028,DualView,Macro-F1,0.6142104942801815
+DenseNet-121,2028,DualView,Balanced accuracy,0.6175343175343175
+DenseNet-121,2028,DualView,Brier score,0.2539591185898203
+DenseNet-121,2028,DualView,Confidence ECE,0.15973467266596522
+DenseNet-121,2028,DualView,pointing_game,0.3121597096188748
+DenseNet-121,2028,DualView,lesion_energy_ratio,0.14380719043799037
+DenseNet-121,2028,DualView,top20_iou,0.17569456258349947
+DenseNet-121,2028,Consistency,AUROC,0.67538216768986
+DenseNet-121,2028,Consistency,AUPRC,0.7700235186870945
+DenseNet-121,2028,Consistency,Macro-F1,0.6301983668954233
+DenseNet-121,2028,Consistency,Balanced accuracy,0.6312724312724313
+DenseNet-121,2028,Consistency,Brier score,0.24038083253960224
+DenseNet-121,2028,Consistency,Confidence ECE,0.13449082762913603
+DenseNet-121,2028,Consistency,pointing_game,0.3408348457350272
+DenseNet-121,2028,Consistency,lesion_energy_ratio,0.1566712522853069
+DenseNet-121,2028,Consistency,top20_iou,0.19353323303935832
+DenseNet-121,2029,ERM,AUROC,0.6440456978918517
+DenseNet-121,2029,ERM,AUPRC,0.7472262614904404
+DenseNet-121,2029,ERM,Macro-F1,0.6066969349819283
+DenseNet-121,2029,ERM,Balanced accuracy,0.6083916083916083
+DenseNet-121,2029,ERM,Brier score,0.2638678250230668
+DenseNet-121,2029,ERM,Confidence ECE,0.15456452711912513
+DenseNet-121,2029,ERM,pointing_game,0.3372050816696915
+DenseNet-121,2029,ERM,lesion_energy_ratio,0.14492577068319956
+DenseNet-121,2029,ERM,top20_iou,0.16739701778324362
+DenseNet-121,2029,DualView,AUROC,0.6508713508713508
+DenseNet-121,2029,DualView,AUPRC,0.7492794976486422
+DenseNet-121,2029,DualView,Macro-F1,0.6099437561242212
+DenseNet-121,2029,DualView,Balanced accuracy,0.6137603137603138
+DenseNet-121,2029,DualView,Brier score,0.25347174834070924
+DenseNet-121,2029,DualView,Confidence ECE,0.14019087393974258
+DenseNet-121,2029,DualView,pointing_game,0.279491833030853
+DenseNet-121,2029,DualView,lesion_energy_ratio,0.13610424435827212
+DenseNet-121,2029,DualView,top20_iou,0.15734697346537255
+DenseNet-121,2029,Consistency,AUROC,0.6594812594812595
+DenseNet-121,2029,Consistency,AUPRC,0.7618837729778423
+DenseNet-121,2029,Consistency,Macro-F1,0.6204358547224746
+DenseNet-121,2029,Consistency,Balanced accuracy,0.6253191253191254
+DenseNet-121,2029,Consistency,Brier score,0.24463239474557327
+DenseNet-121,2029,Consistency,Confidence ECE,0.11522101213675612
+DenseNet-121,2029,Consistency,pointing_game,0.30344827586206896
+DenseNet-121,2029,Consistency,lesion_energy_ratio,0.1426054092599797
+DenseNet-121,2029,Consistency,top20_iou,0.16832754733312838
+DenseNet-121,2030,ERM,AUROC,0.660652168344476
+DenseNet-121,2030,ERM,AUPRC,0.750071985497924
+DenseNet-121,2030,ERM,Macro-F1,0.6187313009595492
+DenseNet-121,2030,ERM,Balanced accuracy,0.6178414178414179
+DenseNet-121,2030,ERM,Brier score,0.2563327789186577
+DenseNet-121,2030,ERM,Confidence ECE,0.1793097696501961
+DenseNet-121,2030,ERM,pointing_game,0.3568058076225045
+DenseNet-121,2030,ERM,lesion_energy_ratio,0.147159608441971
+DenseNet-121,2030,ERM,top20_iou,0.17808053364902893
+DenseNet-121,2030,DualView,AUROC,0.6444711983173521
+DenseNet-121,2030,DualView,AUPRC,0.7472145218565007
+DenseNet-121,2030,DualView,Macro-F1,0.5994292056972466
+DenseNet-121,2030,DualView,Balanced accuracy,0.6034965034965034
+DenseNet-121,2030,DualView,Brier score,0.23477510722578435
+DenseNet-121,2030,DualView,Confidence ECE,0.06673750327757652
+DenseNet-121,2030,DualView,pointing_game,0.31687840290381125
+DenseNet-121,2030,DualView,lesion_energy_ratio,0.13273384349824946
+DenseNet-121,2030,DualView,top20_iou,0.1710223718663228
+DenseNet-121,2030,Consistency,AUROC,0.6485190023651562
+DenseNet-121,2030,Consistency,AUPRC,0.7508797055576253
+DenseNet-121,2030,Consistency,Macro-F1,0.6069261021557584
+DenseNet-121,2030,Consistency,Balanced accuracy,0.6122766122766123
+DenseNet-121,2030,Consistency,Brier score,0.2394184790297143
+DenseNet-121,2030,Consistency,Confidence ECE,0.08866970248330888
+DenseNet-121,2030,Consistency,pointing_game,0.3252268602540835
+DenseNet-121,2030,Consistency,lesion_energy_ratio,0.1327828047176291
+DenseNet-121,2030,Consistency,top20_iou,0.17072310773675664

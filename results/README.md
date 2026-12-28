@@ -21,8 +21,7 @@ Notebook 01.
 
 | File | Supports |
 |---|---|
-| [`01_full_image_scores.csv`](01_full_image_scores/01_full_image_scores.csv) | Table II except MCC; accuracy in Table III, sensitivity and specificity in the text |
-| [`01_mcc.csv`](01_full_image_scores/01_mcc.csv) | MCC in Table II, calculated from the sensitivity and specificity in `01_full_image_scores.csv` |
+| [`01_full_image_scores.csv`](01_full_image_scores/01_full_image_scores.csv) | Table II except MCC (see `08b_primary_run_mcc.csv`); accuracy in Table III, sensitivity and specificity in the text |
 | [`01_paired_differences.csv`](01_full_image_scores/01_paired_differences.csv) | Table IV and the DualView minus ERM differences in Section IV-A |
 | [`01_fold_auroc.csv`](01_full_image_scores/01_fold_auroc.csv) | Fold ranges in Section IV-A |
 | [`01_view_auroc.csv`](01_full_image_scores/01_view_auroc.csv) | Table V |
@@ -77,17 +76,29 @@ Notebook 06.
 
 | File | Supports |
 |---|---|
-| [`06_densenet_scores.csv`](06_densenet121/06_densenet_scores.csv) | DenseNet-121 seed 2026, included in the means in Table VIII |
+| [`06_densenet_scores.csv`](06_densenet121/06_densenet_scores.csv) | DenseNet-121 seed 2026, one of the five seeds in Table VIII |
 
 ## `08_more_architectures/`
 
-Notebook 08.
+Notebook 08: the first three DenseNet-121 seeds and the first EfficientNet-B0 seed. The paper uses the five-seed results in the next section, which include these runs.
+
+| File | Content |
+|---|---|
+| [`08_scores.csv`](08_more_architectures/08_scores.csv) | Scores of these seeds |
+| [`08_differences.csv`](08_more_architectures/08_differences.csv) | Paired differences within each seed |
+| [`08_differences_across_seeds.csv`](08_more_architectures/08_differences_across_seeds.csv) | Differences across these seeds |
+
+## `08b_five_seeds_all_networks/`
+
+Notebook 08b: seeds 2026 to 2030 for DenseNet-121 and EfficientNet-B0, including the runs of notebooks 06 and 08.
 
 | File | Supports |
 |---|---|
-| [`08_scores.csv`](08_more_architectures/08_scores.csv) | DenseNet-121 (three seeds) and EfficientNet-B0 rows in Table VIII |
-| [`08_differences.csv`](08_more_architectures/08_differences.csv) | EfficientNet-B0 paired difference in Section IV-D; the other intervals are not in the paper |
-| [`08_differences_across_seeds.csv`](08_more_architectures/08_differences_across_seeds.csv) | DenseNet-121 seed counts in Table VIII |
+| [`08b_mean_sd.csv`](08b_five_seeds_all_networks/08b_mean_sd.csv) | Means and SDs of the DenseNet-121 and EfficientNet-B0 rows in Table VIII |
+| [`08b_differences_across_seeds.csv`](08b_five_seeds_all_networks/08b_differences_across_seeds.csv) | Seed counts of the same rows |
+| [`08b_scores.csv`](08b_five_seeds_all_networks/08b_scores.csv) | Every seed; highest peak hit and number of runs above the image centre in Section IV-D |
+| [`08b_differences.csv`](08b_five_seeds_all_networks/08b_differences.csv) | Paired differences within each seed; the intervals are not in the paper |
+| [`08b_primary_run_mcc.csv`](08b_five_seeds_all_networks/08b_primary_run_mcc.csv) | MCC in Table II |
 
 ## `09_field_without_annotations/`
 
@@ -124,7 +135,7 @@ Notebooks 12 and 13.
 | File | Supports |
 |---|---|
 | [`12_summary.csv`](12_duplicate_images/12_summary.csv) | Section III-A: number of images, exact duplicates and similar pairs |
-| [`13_duplicate_sensitivity.csv`](12_duplicate_images/13_duplicate_sensitivity.csv) | Section III-A: every score with all patients and without the duplicate pair. The table numbers inside this file are one lower than in the paper (its Table I is Table II in the paper), because a related-work table was added after the run |
+| [`13_duplicate_sensitivity.csv`](12_duplicate_images/13_duplicate_sensitivity.csv) | Section III-A: every score with all patients and without the duplicate pair. The table numbers inside this file are one lower than in the paper (its Table I is Table II in the paper), because a related-work table was added after the run. It was run before notebook 08b, so it covers only the earlier seeds of DenseNet-121 and EfficientNet-B0. The same calculation on all five seeds, done separately, changed no mean in Table VIII for these two networks by more than 0.0005 |
 
 ## Reading the files
 

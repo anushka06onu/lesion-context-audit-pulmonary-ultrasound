@@ -12,7 +12,7 @@ The study trains three ResNet-18 configurations on the PU2756 pulmonary ultrasou
 
 - The models of the primary run (seed 2026) rank patients only modestly above chance (AUROC about 0.63 to 0.65). Retrained models and other architectures stayed between 0.62 and 0.68.
 - One training run suggested that Consistency raises calibration error. Five seeds did not support this: mean ECE was 0.067 for ERM and 0.068 for Consistency.
-- With the original (`timm`) starting weights, Consistency placed more Grad-CAM peaks inside the lesion than ERM in all five seeds. The gain was absent with other ImageNet weights in ResNet-18, DenseNet-121 (three seeds) and EfficientNet-B0 (one seed).
+- With the original (`timm`) starting weights, Consistency placed more Grad-CAM peaks inside the lesion than ERM in all five seeds. The gain was absent with other ImageNet weights in ResNet-18, DenseNet-121 and EfficientNet-B0 (five seeds each).
 - When the ultrasound field was estimated without lesion masks, the Consistency gain was smaller (two of three seeds). The masking result remained.
 - An average lesion mask from other folds, which ignores the image, hit the lesion in 61.85% of patients. That is more than any trained model.
 - PU2756 has no exact duplicate files. Of 37 similar image pairs, one shows the same image under two patient identifiers, in the same test fold but with opposite labels. Leaving both records out, without retraining, changed no model score in Tables II and IV to VIII by more than 0.001.
@@ -56,8 +56,9 @@ The revision notebooks read the models and predictions of the original study. Th
 | [`04b_exact_fallback_count`](notebooks/2_revision/04b_exact_fallback_count.ipynb) | Exact number of fallbacks in the original control | Section IV-B |
 | [`05_five_seeds`](notebooks/2_revision/05_five_seeds.ipynb) | Five seeds from the torchvision ImageNet weights | Table VIII |
 | [`05b_five_seeds_original_code`](notebooks/2_revision/05b_five_seeds_original_code.ipynb) | Five seeds with the original training code and weights (`timm` `resnet18.a1_in1k`) | Table VIII |
-| [`06_second_architecture`](notebooks/2_revision/06_second_architecture.ipynb) | DenseNet-121, first seed | Table VIII |
-| [`08_more_architectures`](notebooks/2_revision/08_more_architectures.ipynb) | EfficientNet-B0 and two more DenseNet-121 seeds | Table VIII |
+| [`06_second_architecture`](notebooks/2_revision/06_second_architecture.ipynb) | DenseNet-121, first seed (2026) | Table VIII, through 08b |
+| [`08_more_architectures`](notebooks/2_revision/08_more_architectures.ipynb) | EfficientNet-B0, first seed (2026), and DenseNet-121 seeds 2027 and 2028 | Table VIII, through 08b |
+| [`08b_five_seeds_all_networks`](notebooks/2_revision/08b_five_seeds_all_networks.ipynb) | Remaining seeds for both networks, and the five-seed summary (2026 to 2030). It includes the seeds of 06 and 08 and is the source of the DenseNet-121 and EfficientNet-B0 rows. It also calculates the MCC of the primary run | Table VIII, Section IV-D, MCC in Table II |
 | [`09_field_without_annotations`](notebooks/2_revision/09_field_without_annotations.ipynb) | Ultrasound field without lesion masks, first rule (largest region) | Sections III-B and IV-B |
 | [`09b_field_without_annotations_revised`](notebooks/2_revision/09b_field_without_annotations_revised.ipynb) | Revised rule (brightest region). The first rule chose the wrong region in 27% of patients, often the scanner control panel | Sections III-B and IV-B |
 | [`10_train_without_annotations`](notebooks/2_revision/10_train_without_annotations.ipynb) | DualView and Consistency trained with the field from notebook 09b | Table VIII |
@@ -66,7 +67,7 @@ The revision notebooks read the models and predictions of the original study. Th
 
 The numbers match the names of the output files. Number 07 only collected files and number 11 only packed model files, so they are not included.
 
-Some notebooks read the outputs of others: 03 reads 02, 08 reads 06, 09b reads 09, 10 reads 05b and 09b, and 13 reads the outputs of 12 and of the earlier notebooks.
+Some notebooks read the outputs of others: 03 reads 02, 08 reads 06, 08b reads 06 and 08, 09b reads 09, 10 reads 05b and 09b, and 13 reads the outputs of 12 and of the earlier notebooks.
 
 ## Results
 
@@ -78,7 +79,7 @@ The outputs shown in the notebooks come from the authors' own runs on PU2756. Th
 
 - Pictures that show scans or lesion masks are left out, because the dataset is not redistributed. This also applies to the average-mask plot in notebook 03.
 - Notebook 12 has no saved output, because its output shows scans and patient identifiers. Its counts are in [`12_summary.csv`](results/12_duplicate_images/12_summary.csv).
-- The MCC cell of notebook 01 was added after the run and has no saved output. Its values in [`01_mcc.csv`](results/01_full_image_scores/01_mcc.csv) were calculated from the saved sensitivity and specificity.
+- Notebook 08b has no saved output yet. Its result files are in [`results/08b_five_seeds_all_networks/`](results/README.md).
 - Download messages, software warnings and the lines printed by removed code are left out.
 - Notebook 00 worked through one model at a time, so its outputs show the last execution of each step together with the combined results. Steps 1 and 3 have no saved output, because their printed summary was shortened afterwards.
 
@@ -100,7 +101,7 @@ PU2756_research/
 
 ## Running environment
 
-The notebooks were run in Google Colab with Python 3.13 and PyTorch 2.14.1. Training (00, 05, 05b, 06, 08 and 10) and the notebooks 02, 04 and 04b use a GPU; 01, 03, 09, 09b, 12 and 13 run on a CPU. Notebook 00 comes first, because the others read its outputs. It trains or evaluates one model per execution of a run cell. Finished work is saved and skipped after a restart.
+The notebooks were run in Google Colab with Python 3.13 and PyTorch 2.14.1. Training (00, 05, 05b, 06, 08, 08b and 10) and the notebooks 02, 04 and 04b use a GPU; 01, 03, 09, 09b, 12 and 13 run on a CPU. Notebook 00 comes first, because the others read its outputs. It trains or evaluates one model per execution of a run cell. Finished work is saved and skipped after a restart.
 
 The original study uses `timm` 1.0.19, where `timm.create_model("resnet18", pretrained=True)` loads `resnet18.a1_in1k`. GPU training is not exactly repeatable, so retrained models differ slightly.
 
