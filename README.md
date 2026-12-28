@@ -25,6 +25,7 @@ notebooks/
 results/              Summary tables and Fig. 2, sorted by notebook
 requirements.txt      Python packages
 CITATION.cff          Citation details
+LICENSE               MIT licence for the code
 ```
 
 ## Original study
@@ -68,6 +69,14 @@ Some notebooks read the outputs of others: 03 reads 02, 08 reads 06, 09b reads 0
 
 The summary tables are in [`results/`](results/README.md), with the paper table or section that each file supports.
 
+## Saved outputs in the notebooks
+
+The outputs shown in the notebooks come from the authors' own runs on PU2756. The revision was run on 27 and 28 December 2026. After the runs, the text and layout of the notebooks were tidied and a few parts not used in the paper were removed. The calculations were not changed.
+
+- Pictures that show scans or lesion masks are left out, because the dataset is not redistributed. This also applies to the average-mask plot in notebook 03.
+- Download messages, software warnings and the lines printed by removed code are left out.
+- Notebook 00 worked through one model at a time, so its outputs show the last execution of each step together with the combined results. Steps 1 and 3 have no saved output, because their printed summary was shortened afterwards.
+
 ## Data
 
 The dataset is not included. PU2756 is available from its authors:
@@ -95,3 +104,7 @@ Trained model weights are not included in this repository.
 ## Limits
 
 This is research code from one dataset. It has had no external validation and must not be used for diagnosis.
+
+## Licence
+
+The code is released under the [MIT licence](LICENSE). The licence does not cover the PU2756 dataset, which belongs to its authors.
