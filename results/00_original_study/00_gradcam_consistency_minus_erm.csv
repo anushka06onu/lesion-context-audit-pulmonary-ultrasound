@@ -1,0 +1,4 @@
+metric,paired_patients,erm_mean,consistency_mean,difference_consistency_minus_erm,ci_low_95,ci_high_95
+pointing_game,2755,0.197459,0.262795,0.065336,0.047187,0.083848
+lesion_energy_ratio,2755,0.130456,0.160590,0.030134,0.026020,0.034240
+top20_iou,2755,0.120761,0.154786,0.034025,0.029579,0.038507

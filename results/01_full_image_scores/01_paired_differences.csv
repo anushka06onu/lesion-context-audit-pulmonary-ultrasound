@@ -1,0 +1,19 @@
+comparison,metric,difference_of_printed,difference_unrounded,ci_low,ci_high
+Consistency - ERM,AUROC,0.0005,0.000581,-0.0184,0.0199
+Consistency - ERM,AUPRC,-0.0104,-0.010356,-0.0299,0.0097
+Consistency - ERM,Macro-F1,0.015,0.01498,-0.0031,0.0334
+Consistency - ERM,Balanced accuracy,0.015,0.015044,-0.0035,0.0336
+Consistency - ERM,Brier score,0.013,0.012937,0.0062,0.0199
+Consistency - ERM,Confidence ECE,0.0754,0.075405,0.0493,0.0863
+Consistency - DualView,AUROC,-0.0102,-0.010159,-0.028,0.0074
+Consistency - DualView,AUPRC,-0.0111,-0.011061,-0.0289,0.0062
+Consistency - DualView,Macro-F1,0.0058,0.005841,-0.011,0.0231
+Consistency - DualView,Balanced accuracy,0.0047,0.004766,-0.0127,0.0225
+Consistency - DualView,Brier score,0.0072,0.007191,0.0005,0.0138
+Consistency - DualView,Confidence ECE,0.0345,0.034559,0.0139,0.0488
+DualView - ERM,AUROC,0.0107,0.01074,-0.007,0.0282
+DualView - ERM,AUPRC,0.0007,0.000705,-0.0158,0.0178
+DualView - ERM,Macro-F1,0.0092,0.009139,-0.0085,0.0269
+DualView - ERM,Balanced accuracy,0.0103,0.010279,-0.0077,0.0285
+DualView - ERM,Brier score,0.0058,0.005746,0.0004,0.0112
+DualView - ERM,Confidence ECE,0.0409,0.040846,0.0191,0.0538

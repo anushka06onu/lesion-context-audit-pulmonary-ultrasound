@@ -1,0 +1,13 @@
+# Data, weights and patient-level outputs stay out of the repository
+*.zip
+*.pt
+*.pth
+*.npy
+*.npz
+*.xlsx
+*.csv
+!results/**/*.csv
+PU2756_research/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

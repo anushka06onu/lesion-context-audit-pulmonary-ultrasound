@@ -1,0 +1,10 @@
+,first rule (09): largest region,revised rule (09b): brightest region
+patients,2755.0,2755.0
+mean IoU of the two fields,0.725956309597582,0.9887746230142145
+median IoU,1.0,1.0
+share with IoU above 0.95,0.717967332123412,0.9622504537205082
+share with IoU below 0.50,0.27223230490018147,0.006533575317604356
+patients with IoU below 0.50,750.0,18.0
+new field: mean lesion coverage,0.7193081137152048,0.9760259139013556
+new field: share covering 95% of lesion,0.6754990925589837,0.8842105263157894
+new field: share covering under 50% of lesion,0.27223230490018147,0.005807622504537205

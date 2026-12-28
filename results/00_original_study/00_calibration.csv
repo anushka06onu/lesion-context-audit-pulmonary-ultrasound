@@ -1,0 +1,4 @@
+method,n,ece_15_bins,brier_score
+ERM,2756,0.016930,0.228221
+DualView,2756,0.057776,0.233967
+Consistency,2756,0.092335,0.241158

@@ -1,0 +1,12 @@
+,value
+patients,2755.0
+mean IoU of the two fields,0.725956309597582
+median IoU,1.0
+share with IoU above 0.95,0.717967332123412
+share with IoU below 0.50,0.27223230490018147
+original field: mean area,0.396623053099829
+new field: mean area,0.41004580944368635
+original field: share covering 95% of lesion,1.0
+new field: mean lesion coverage,0.7193081137152048
+new field: share covering 95% of lesion,0.6754990925589837
+new field: share covering under 50% of lesion,0.27223230490018147

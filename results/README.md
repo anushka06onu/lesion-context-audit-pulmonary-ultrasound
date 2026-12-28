@@ -1,0 +1,126 @@
+# Results
+
+Summary results behind the paper, sorted by notebook. Each file name starts with the number of the notebook that wrote it. Tables and figures are numbered as in the revised paper.
+
+Patient-level predictions and dataset images are not included. The notebooks recreate them from the PU2756 data.
+
+## `00_original_study/`
+
+Original study, steps 7 to 9 of notebook 00. The files hold the values printed by the original run, with six decimals.
+
+| File | Supports |
+|---|---|
+| [`00_calibration.csv`](00_original_study/00_calibration.csv) | ECE and Brier score in Table I |
+| [`00_masking_controls.csv`](00_original_study/00_masking_controls.csv) | Table V |
+| [`00_gradcam_consistency_minus_erm.csv`](00_original_study/00_gradcam_consistency_minus_erm.csv) | Consistency and ERM scores in Table VI, and their difference |
+
+## `01_full_image_scores/`
+
+Notebook 01.
+
+| File | Supports |
+|---|---|
+| [`01_full_image_scores.csv`](01_full_image_scores/01_full_image_scores.csv) | Table I; accuracy, sensitivity and specificity in Table II and the text |
+| [`01_paired_differences.csv`](01_full_image_scores/01_paired_differences.csv) | Table III and the DualView minus ERM differences in Section IV-A |
+| [`01_fold_auroc.csv`](01_full_image_scores/01_fold_auroc.csv) | Fold ranges in Section IV-A |
+| [`01_view_auroc.csv`](01_full_image_scores/01_view_auroc.csv) | Table IV |
+| [`01_reliability_bin_counts.csv`](01_full_image_scores/01_reliability_bin_counts.csv) | Bin counts in Fig. 2 |
+| [`reliability.pdf`](01_full_image_scores/reliability.pdf) | Fig. 2 |
+
+## `02_gradcam_grounding/`
+
+Notebook 02.
+
+| File | Supports |
+|---|---|
+| [`02_gradcam_differences.csv`](02_gradcam_grounding/02_gradcam_differences.csv) | Paired differences in Table VI |
+| [`02_peak_hit_by_fold.csv`](02_gradcam_grounding/02_peak_hit_by_fold.csv) | Fold differences in Section IV-C |
+| [`02_checkpoint_identity.csv`](02_gradcam_grounding/02_checkpoint_identity.csv) | Check: each set of weights reproduces its own saved predictions |
+| [`02_check_against_saved.csv`](02_gradcam_grounding/02_check_against_saved.csv) | Check: recomputed Grad-CAM scores agree with the saved ones |
+
+## `03_spatial_baselines/`
+
+Notebook 03.
+
+| File | Supports |
+|---|---|
+| [`03_grounding_and_baselines.csv`](03_spatial_baselines/03_grounding_and_baselines.csv) | Scores in Table VI |
+| [`03_model_minus_baseline.csv`](03_spatial_baselines/03_model_minus_baseline.csv) | Model minus baseline differences in Section IV-C |
+
+## `04_translated_mask_control/`
+
+Notebooks 04 and 04b.
+
+| File | Supports |
+|---|---|
+| [`04b_exact_control.csv`](04_translated_mask_control/04b_exact_control.csv) | Exact fallback analysis in Section IV-B (169 of 2,755 patients used the fallback); the dilated-removal and translated-control AUROC also appear in Table V |
+| [`04_control_summary.csv`](04_translated_mask_control/04_control_summary.csv) | Field-restricted control in Section IV-B (last row) |
+
+## `05_five_seeds/`
+
+Notebooks 05 and 05b.
+
+| File | Supports |
+|---|---|
+| [`05b_seed_metrics.csv`](05_five_seeds/05b_seed_metrics.csv) | Every seed, for both sets of ResNet-18 starting weights |
+| [`05b_seed_mean_sd.csv`](05_five_seeds/05b_seed_mean_sd.csv) | Means and SDs in Table VII |
+| [`05b_seed_differences.csv`](05_five_seeds/05b_seed_differences.csv) | Seed counts in Table VII and SDs in Sections IV-D and V |
+| [`05b_seed2026_beside_original.csv`](05_five_seeds/05b_seed2026_beside_original.csv) | Audited run beside the retrained seed 2026, Section IV-D |
+
+## `06_densenet121/`
+
+Notebook 06.
+
+| File | Supports |
+|---|---|
+| [`06_densenet_scores.csv`](06_densenet121/06_densenet_scores.csv) | DenseNet-121 seed 2026, included in the means in Table VII |
+
+## `08_more_architectures/`
+
+Notebook 08.
+
+| File | Supports |
+|---|---|
+| [`08_scores.csv`](08_more_architectures/08_scores.csv) | DenseNet-121 (three seeds) and EfficientNet-B0 rows in Table VII |
+| [`08_differences.csv`](08_more_architectures/08_differences.csv) | EfficientNet-B0 paired difference in Section IV-D; the other intervals are not in the paper |
+| [`08_differences_across_seeds.csv`](08_more_architectures/08_differences_across_seeds.csv) | DenseNet-121 seed counts in Table VII |
+
+## `09_field_without_annotations/`
+
+Notebook 09.
+
+| File | Supports |
+|---|---|
+| [`09_field_agreement.csv`](09_field_without_annotations/09_field_agreement.csv) | First rule, Sections III-B and IV-B: agreement with the original field. This rule chose the wrong region in 750 of 2,755 patients, often the scanner control panel |
+| [`09_field_view_auroc.csv`](09_field_without_annotations/09_field_view_auroc.csv) | First rule, Section IV-B: the audited models on the new field view |
+
+## `09b_revised_field_rule/`
+
+Notebook 09b.
+
+| File | Supports |
+|---|---|
+| [`09b_field_agreement.csv`](09b_revised_field_rule/09b_field_agreement.csv) | Sections III-B and IV-B: agreement of both rules with the original field |
+| [`09b_field_view_auroc.csv`](09b_revised_field_rule/09b_field_view_auroc.csv) | Section IV-B: the audited models on the field view under each rule |
+| [`09b_control_summary.csv`](09b_revised_field_rule/09b_control_summary.csv) | Section IV-B: field-restricted control under the revised rule. The original field gives 2,042 patients here and 2,064 in notebook 04, because this notebook rebuilds the field from the full-size images |
+
+## `10_training_without_annotations/`
+
+Notebook 10.
+
+| File | Supports |
+|---|---|
+| [`10_seed_metrics.csv`](10_training_without_annotations/10_seed_metrics.csv) | Every seed; seed counts for the annotation-free field in Table VII |
+| [`10_seed_mean_sd.csv`](10_training_without_annotations/10_seed_mean_sd.csv) | Means and SDs for the annotation-free field in Table VII, and the same seeds with the original field in Section IV-D |
+
+## Reading the files
+
+- **Metrics:** `pointing_game` is the peak hit, `lesion_energy_ratio` is the lesion energy, and `top20_iou` is the IoU.
+- **Image views:** `interface_suppressed` is the primary field and `interface_only` is the area outside it.
+- **Intervals:** `ci_low` and `ci_high` are paired 95% bootstrap limits over patients. They do not include variation between training runs.
+- **Starting weights:** `timm a1_in1k (original code)` is the set used by the audited models. `torchvision IMAGENET1K_V1 (notebook 05)` is the second set.
+- **Rounding:** the paper takes each difference between scores rounded to four decimals, so its last digit can differ from these files by one.
+
+## Not in this folder
+
+- **Table II:** the published rows come from the cited SEED-Net paper.

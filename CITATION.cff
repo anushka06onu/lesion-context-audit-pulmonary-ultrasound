@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use this code, please cite the paper.
+title: A Lesion–Context Audit of Grounding and Calibration in Pulmonary Ultrasound Classification
+type: software
+authors:
+  - family-names: Anushka
+    given-names: Fateha Hossain
+  - family-names: Ahamed
+    given-names: Md. Sazzadur
