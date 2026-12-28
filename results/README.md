@@ -113,6 +113,15 @@ Notebook 10.
 | [`10_seed_metrics.csv`](10_training_without_annotations/10_seed_metrics.csv) | Every seed; seed counts for the annotation-free field in Table VII |
 | [`10_seed_mean_sd.csv`](10_training_without_annotations/10_seed_mean_sd.csv) | Means and SDs for the annotation-free field in Table VII, and the same seeds with the original field in Section IV-D |
 
+## `12_duplicate_images/`
+
+Notebooks 12 and 13.
+
+| File | Supports |
+|---|---|
+| [`12_summary.csv`](12_duplicate_images/12_summary.csv) | Section III-A: number of images, exact duplicates and similar pairs |
+| [`13_duplicate_sensitivity.csv`](12_duplicate_images/13_duplicate_sensitivity.csv) | Section III-A: every score with all patients and without the duplicate pair |
+
 ## Reading the files
 
 - **Metrics:** `pointing_game` is the peak hit, `lesion_energy_ratio` is the lesion energy, and `top20_iou` is the IoU.
