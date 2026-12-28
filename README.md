@@ -15,7 +15,7 @@ The study trains three ResNet-18 configurations on the PU2756 pulmonary ultrasou
 - With the original starting weights, Consistency placed more Grad-CAM peaks inside the lesion than ERM in all five seeds. The gain was absent with other ImageNet weights in ResNet-18, DenseNet-121 (three seeds) and EfficientNet-B0 (one seed).
 - When the ultrasound field was estimated without lesion masks, the Consistency gain was smaller (two of three seeds). The masking result remained.
 - An average lesion mask from other folds, which ignores the image, hit the lesion in 61.85% of patients. That is more than any trained model.
-- PU2756 has no exact duplicate files. Of 37 similar image pairs, one shows the same image under two patient identifiers, in the same test fold but with opposite labels. Leaving both records out, without retraining, changed no model score in Tables I and III to VII by more than 0.001.
+- PU2756 has no exact duplicate files. Of 37 similar image pairs, one shows the same image under two patient identifiers, in the same test fold but with opposite labels. Leaving both records out, without retraining, changed no model score in Tables II and IV to VIII by more than 0.001.
 
 ## Repository layout
 
@@ -37,11 +37,11 @@ LICENSE               MIT licence for the code
 |---|---|---|
 | 1 to 3 | Setup, data inventory, official folds | Section III-A |
 | 4 | Six image views derived from the lesion masks | Section III-B |
-| 5 | Training and evaluation of ERM and Consistency | Tables I, III and IV |
-| 6 | Training and evaluation of DualView | Tables I, III and IV |
-| 7 | Calibration | Table I |
-| 8 | Masking controls | Table V |
-| 9 | Grad-CAM agreement with the lesion masks | Table VI |
+| 5 | Training and evaluation of ERM and Consistency | Tables II, IV and V |
+| 6 | Training and evaluation of DualView | Tables II, IV and V |
+| 7 | Calibration | Table II |
+| 8 | Masking controls | Table VI |
+| 9 | Grad-CAM agreement with the lesion masks | Table VII |
 
 ## Revision
 
@@ -49,18 +49,18 @@ The revision notebooks read the models and predictions of the original study. Th
 
 | Notebook | Content | Paper |
 |---|---|---|
-| [`01_reproduce_paper_tables`](notebooks/2_revision/01_reproduce_paper_tables.ipynb) | Full-image scores, paired intervals, AUROC by image view, and the reliability diagram with bin counts | Tables I, III and IV, Fig. 2 |
-| [`02_dualview_gradcam`](notebooks/2_revision/02_dualview_gradcam.ipynb) | Grad-CAM for all three methods | Table VI |
-| [`03_spatial_baselines`](notebooks/2_revision/03_spatial_baselines.ipynb) | Baseline maps that ignore the image: uniform, centred Gaussian, average lesion mask | Table VI |
+| [`01_reproduce_paper_tables`](notebooks/2_revision/01_reproduce_paper_tables.ipynb) | Full-image scores, paired intervals, AUROC by image view, and the reliability diagram with bin counts | Tables II, IV and V, Fig. 2 |
+| [`02_dualview_gradcam`](notebooks/2_revision/02_dualview_gradcam.ipynb) | Grad-CAM for all three methods | Table VII |
+| [`03_spatial_baselines`](notebooks/2_revision/03_spatial_baselines.ipynb) | Baseline maps that ignore the image: uniform, centred Gaussian, average lesion mask | Table VII |
 | [`04_translated_mask_control`](notebooks/2_revision/04_translated_mask_control.ipynb) | Translated-mask control placed inside the ultrasound field | Section IV-B |
 | [`04b_exact_fallback_count`](notebooks/2_revision/04b_exact_fallback_count.ipynb) | Exact number of fallbacks in the original control | Section IV-B |
-| [`05_five_seeds`](notebooks/2_revision/05_five_seeds.ipynb) | Five seeds from the torchvision ImageNet weights | Table VII |
-| [`05b_five_seeds_original_code`](notebooks/2_revision/05b_five_seeds_original_code.ipynb) | Five seeds with the original training code and weights (`timm` `resnet18.a1_in1k`) | Table VII |
-| [`06_second_architecture`](notebooks/2_revision/06_second_architecture.ipynb) | DenseNet-121, first seed | Table VII |
-| [`08_more_architectures`](notebooks/2_revision/08_more_architectures.ipynb) | EfficientNet-B0 and two more DenseNet-121 seeds | Table VII |
+| [`05_five_seeds`](notebooks/2_revision/05_five_seeds.ipynb) | Five seeds from the torchvision ImageNet weights | Table VIII |
+| [`05b_five_seeds_original_code`](notebooks/2_revision/05b_five_seeds_original_code.ipynb) | Five seeds with the original training code and weights (`timm` `resnet18.a1_in1k`) | Table VIII |
+| [`06_second_architecture`](notebooks/2_revision/06_second_architecture.ipynb) | DenseNet-121, first seed | Table VIII |
+| [`08_more_architectures`](notebooks/2_revision/08_more_architectures.ipynb) | EfficientNet-B0 and two more DenseNet-121 seeds | Table VIII |
 | [`09_field_without_annotations`](notebooks/2_revision/09_field_without_annotations.ipynb) | Ultrasound field without lesion masks, first rule (largest region) | Sections III-B and IV-B |
 | [`09b_field_without_annotations_revised`](notebooks/2_revision/09b_field_without_annotations_revised.ipynb) | Revised rule (brightest region). The first rule chose the wrong region in 27% of patients, often the scanner control panel | Sections III-B and IV-B |
-| [`10_train_without_annotations`](notebooks/2_revision/10_train_without_annotations.ipynb) | DualView and Consistency trained with the field from notebook 09b | Table VII |
+| [`10_train_without_annotations`](notebooks/2_revision/10_train_without_annotations.ipynb) | DualView and Consistency trained with the field from notebook 09b | Table VIII |
 | [`12_duplicate_image_check`](notebooks/2_revision/12_duplicate_image_check.ipynb) | Search for duplicate images, with a visual review of the similar pairs | Section III-A |
 | [`13_duplicate_sensitivity`](notebooks/2_revision/13_duplicate_sensitivity.ipynb) | Scores without the one duplicate pair | Section III-A |
 

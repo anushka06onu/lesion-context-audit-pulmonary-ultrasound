@@ -10,9 +10,9 @@ Original study, steps 7 to 9 of notebook 00. The files hold the values printed b
 
 | File | Supports |
 |---|---|
-| [`00_calibration.csv`](00_original_study/00_calibration.csv) | ECE and Brier score in Table I |
-| [`00_masking_controls.csv`](00_original_study/00_masking_controls.csv) | Table V |
-| [`00_gradcam_consistency_minus_erm.csv`](00_original_study/00_gradcam_consistency_minus_erm.csv) | Consistency and ERM scores in Table VI, and their difference |
+| [`00_calibration.csv`](00_original_study/00_calibration.csv) | ECE and Brier score in Table II |
+| [`00_masking_controls.csv`](00_original_study/00_masking_controls.csv) | Table VI |
+| [`00_gradcam_consistency_minus_erm.csv`](00_original_study/00_gradcam_consistency_minus_erm.csv) | Consistency and ERM scores in Table VII, and their difference |
 
 ## `01_full_image_scores/`
 
@@ -20,10 +20,10 @@ Notebook 01.
 
 | File | Supports |
 |---|---|
-| [`01_full_image_scores.csv`](01_full_image_scores/01_full_image_scores.csv) | Table I; accuracy, sensitivity and specificity in Table II and the text |
-| [`01_paired_differences.csv`](01_full_image_scores/01_paired_differences.csv) | Table III and the DualView minus ERM differences in Section IV-A |
+| [`01_full_image_scores.csv`](01_full_image_scores/01_full_image_scores.csv) | Table II; accuracy, sensitivity and specificity in Table III and the text |
+| [`01_paired_differences.csv`](01_full_image_scores/01_paired_differences.csv) | Table IV and the DualView minus ERM differences in Section IV-A |
 | [`01_fold_auroc.csv`](01_full_image_scores/01_fold_auroc.csv) | Fold ranges in Section IV-A |
-| [`01_view_auroc.csv`](01_full_image_scores/01_view_auroc.csv) | Table IV |
+| [`01_view_auroc.csv`](01_full_image_scores/01_view_auroc.csv) | Table V |
 | [`01_reliability_bin_counts.csv`](01_full_image_scores/01_reliability_bin_counts.csv) | Bin counts in Fig. 2 |
 | [`reliability.pdf`](01_full_image_scores/reliability.pdf) | Fig. 2 |
 
@@ -33,7 +33,7 @@ Notebook 02.
 
 | File | Supports |
 |---|---|
-| [`02_gradcam_differences.csv`](02_gradcam_grounding/02_gradcam_differences.csv) | Paired differences in Table VI |
+| [`02_gradcam_differences.csv`](02_gradcam_grounding/02_gradcam_differences.csv) | Paired differences in Table VII |
 | [`02_peak_hit_by_fold.csv`](02_gradcam_grounding/02_peak_hit_by_fold.csv) | Fold differences in Section IV-C |
 | [`02_checkpoint_identity.csv`](02_gradcam_grounding/02_checkpoint_identity.csv) | Check: each set of weights reproduces its own saved predictions |
 | [`02_check_against_saved.csv`](02_gradcam_grounding/02_check_against_saved.csv) | Check: recomputed Grad-CAM scores agree with the saved ones |
@@ -44,7 +44,7 @@ Notebook 03.
 
 | File | Supports |
 |---|---|
-| [`03_grounding_and_baselines.csv`](03_spatial_baselines/03_grounding_and_baselines.csv) | Scores in Table VI |
+| [`03_grounding_and_baselines.csv`](03_spatial_baselines/03_grounding_and_baselines.csv) | Scores in Table VII |
 | [`03_model_minus_baseline.csv`](03_spatial_baselines/03_model_minus_baseline.csv) | Model minus baseline differences in Section IV-C |
 
 ## `04_translated_mask_control/`
@@ -53,7 +53,7 @@ Notebooks 04 and 04b.
 
 | File | Supports |
 |---|---|
-| [`04b_exact_control.csv`](04_translated_mask_control/04b_exact_control.csv) | Exact fallback analysis in Section IV-B (169 of 2,755 patients used the fallback); the dilated-removal and translated-control AUROC also appear in Table V |
+| [`04b_exact_control.csv`](04_translated_mask_control/04b_exact_control.csv) | Exact fallback analysis in Section IV-B (169 of 2,755 patients used the fallback); the dilated-removal and translated-control AUROC also appear in Table VI |
 | [`04_control_summary.csv`](04_translated_mask_control/04_control_summary.csv) | Field-restricted control in Section IV-B (last row) |
 
 ## `05_five_seeds/`
@@ -63,8 +63,8 @@ Notebooks 05 and 05b.
 | File | Supports |
 |---|---|
 | [`05b_seed_metrics.csv`](05_five_seeds/05b_seed_metrics.csv) | Every seed, for both sets of ResNet-18 starting weights |
-| [`05b_seed_mean_sd.csv`](05_five_seeds/05b_seed_mean_sd.csv) | Means and SDs in Table VII |
-| [`05b_seed_differences.csv`](05_five_seeds/05b_seed_differences.csv) | Seed counts in Table VII and SDs in Sections IV-D and V |
+| [`05b_seed_mean_sd.csv`](05_five_seeds/05b_seed_mean_sd.csv) | Means and SDs in Table VIII |
+| [`05b_seed_differences.csv`](05_five_seeds/05b_seed_differences.csv) | Seed counts in Table VIII and SDs in Sections IV-D and V |
 | [`05b_seed2026_beside_original.csv`](05_five_seeds/05b_seed2026_beside_original.csv) | Audited run beside the retrained seed 2026, Section IV-D |
 
 ## `06_densenet121/`
@@ -73,7 +73,7 @@ Notebook 06.
 
 | File | Supports |
 |---|---|
-| [`06_densenet_scores.csv`](06_densenet121/06_densenet_scores.csv) | DenseNet-121 seed 2026, included in the means in Table VII |
+| [`06_densenet_scores.csv`](06_densenet121/06_densenet_scores.csv) | DenseNet-121 seed 2026, included in the means in Table VIII |
 
 ## `08_more_architectures/`
 
@@ -81,9 +81,9 @@ Notebook 08.
 
 | File | Supports |
 |---|---|
-| [`08_scores.csv`](08_more_architectures/08_scores.csv) | DenseNet-121 (three seeds) and EfficientNet-B0 rows in Table VII |
+| [`08_scores.csv`](08_more_architectures/08_scores.csv) | DenseNet-121 (three seeds) and EfficientNet-B0 rows in Table VIII |
 | [`08_differences.csv`](08_more_architectures/08_differences.csv) | EfficientNet-B0 paired difference in Section IV-D; the other intervals are not in the paper |
-| [`08_differences_across_seeds.csv`](08_more_architectures/08_differences_across_seeds.csv) | DenseNet-121 seed counts in Table VII |
+| [`08_differences_across_seeds.csv`](08_more_architectures/08_differences_across_seeds.csv) | DenseNet-121 seed counts in Table VIII |
 
 ## `09_field_without_annotations/`
 
@@ -110,8 +110,8 @@ Notebook 10.
 
 | File | Supports |
 |---|---|
-| [`10_seed_metrics.csv`](10_training_without_annotations/10_seed_metrics.csv) | Every seed; seed counts for the annotation-free field in Table VII |
-| [`10_seed_mean_sd.csv`](10_training_without_annotations/10_seed_mean_sd.csv) | Means and SDs for the annotation-free field in Table VII, and the same seeds with the original field in Section IV-D |
+| [`10_seed_metrics.csv`](10_training_without_annotations/10_seed_metrics.csv) | Every seed; seed counts for the annotation-free field in Table VIII |
+| [`10_seed_mean_sd.csv`](10_training_without_annotations/10_seed_mean_sd.csv) | Means and SDs for the annotation-free field in Table VIII, and the same seeds with the original field in Section IV-D |
 
 ## `12_duplicate_images/`
 
@@ -120,7 +120,7 @@ Notebooks 12 and 13.
 | File | Supports |
 |---|---|
 | [`12_summary.csv`](12_duplicate_images/12_summary.csv) | Section III-A: number of images, exact duplicates and similar pairs |
-| [`13_duplicate_sensitivity.csv`](12_duplicate_images/13_duplicate_sensitivity.csv) | Section III-A: every score with all patients and without the duplicate pair |
+| [`13_duplicate_sensitivity.csv`](12_duplicate_images/13_duplicate_sensitivity.csv) | Section III-A: every score with all patients and without the duplicate pair. The table numbers inside this file are one lower than in the paper (its Table I is Table II in the paper), because a related-work table was added after the run |
 
 ## Reading the files
 
@@ -132,4 +132,5 @@ Notebooks 12 and 13.
 
 ## Not in this folder
 
-- **Table II:** the published rows come from the cited SEED-Net paper.
+- **Table I:** it summarises related work and has no results from this study.
+- **Table III:** the published rows come from the cited SEED-Net paper.
