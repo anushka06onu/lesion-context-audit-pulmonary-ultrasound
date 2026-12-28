@@ -74,7 +74,7 @@ The summary tables are in [`results/`](results/README.md), with the paper table 
 
 ## Saved outputs in the notebooks
 
-The outputs shown in the notebooks come from the authors' own runs on PU2756. The revision was run on 27 and 28 December 2026. After the runs, the text and layout of the notebooks were tidied and a few parts not used in the paper were removed. The calculations were not changed.
+The outputs shown in the notebooks come from the authors' own runs on PU2756. The revision was run on 27 and 28 December 2026. After the runs, the text and layout of the notebooks were tidied and a few parts not used in the paper were removed. The calculations were not changed. One patient identifier written in notebook 00 was replaced by code that finds the same record, the only one with an empty mask.
 
 - Pictures that show scans or lesion masks are left out, because the dataset is not redistributed. This also applies to the average-mask plot in notebook 03.
 - Notebook 12 has no saved output, because its output shows scans and patient identifiers. Its counts are in [`12_summary.csv`](results/12_duplicate_images/12_summary.csv).
@@ -103,7 +103,7 @@ The notebooks were run in Google Colab with Python 3.13 and PyTorch 2.14.1. Trai
 
 The original study uses `timm` 1.0.19, where `timm.create_model("resnet18", pretrained=True)` loads `resnet18.a1_in1k`. GPU training is not exactly repeatable, so retrained models differ slightly.
 
-Trained model weights are not included in this repository.
+Trained model weights are not included in this repository. They are available from the authors on request.
 
 ## Limits
 
