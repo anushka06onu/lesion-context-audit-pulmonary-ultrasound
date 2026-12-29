@@ -28,7 +28,7 @@ Notebook 01.
 | [`01_mcnemar.csv`](01_full_image_scores/01_mcnemar.csv) | McNemar test in Section IV-A, as printed by the notebook |
 | [`01_wilcoxon_holm.csv`](01_full_image_scores/01_wilcoxon_holm.csv) | Wilcoxon tests with Holm adjustment in Section IV-B |
 | [`01_reliability_bin_counts.csv`](01_full_image_scores/01_reliability_bin_counts.csv) | Bin counts in Fig. 2 |
-| [`reliability.pdf`](01_full_image_scores/reliability.pdf) | Fig. 2 |
+| [`reliability.pdf`](01_full_image_scores/reliability.pdf) | First version of Fig. 2, with the same data |
 
 ## `02_gradcam_grounding/`
 
@@ -130,12 +130,21 @@ Notebook 10.
 
 ## `12_duplicate_images/`
 
-Notebooks 12 and 13.
+Notebooks 12, 13 and 14.
 
 | File | Supports |
 |---|---|
 | [`12_summary.csv`](12_duplicate_images/12_summary.csv) | Section III-A: number of images, exact duplicates and similar pairs |
-| [`13_duplicate_sensitivity.csv`](12_duplicate_images/13_duplicate_sensitivity.csv) | Section III-A: every score with all patients and without the duplicate pair. The table numbers inside this file are one lower than in the paper (its Table I is Table II in the paper), because a related-work table was added after the run. It was run before notebook 08b, so it covers only the earlier seeds of DenseNet-121 and EfficientNet-B0. The same calculation on all five seeds, done separately, changed no mean in Table VIII for these two networks by more than 0.0005 |
+| [`13_duplicate_sensitivity.csv`](12_duplicate_images/13_duplicate_sensitivity.csv) | Section III-A: every score with all patients and without the duplicate pair. The table numbers inside this file are one lower than in the paper (its Table I is Table II in the paper), because a related-work table was added after the run. It was run before notebook 08b, so it covers only the earlier seeds of DenseNet-121 and EfficientNet-B0; the next file covers all five |
+| [`14_duplicate_sensitivity_five_seeds.csv`](12_duplicate_images/14_duplicate_sensitivity_five_seeds.csv) | Section III-A: the same check for the MCC in Table II and for the DenseNet-121 and EfficientNet-B0 rows of Table VIII with five seeds. The largest change is 0.0005 and no seed count changes. Table numbers are those of the paper |
+
+## `14_reliability_diagram/`
+
+Notebook 14.
+
+| File | Supports |
+|---|---|
+| [`14_reliability.pdf`](14_reliability_diagram/14_reliability.pdf) | Fig. 2 |
 
 ## Reading the files
 

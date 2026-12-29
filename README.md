@@ -49,7 +49,7 @@ The revision notebooks read the models and predictions of the original study. Th
 
 | Notebook | Content | Paper |
 |---|---|---|
-| [`01_reproduce_paper_tables`](notebooks/2_revision/01_reproduce_paper_tables.ipynb) | Full-image scores, paired intervals, AUROC by image view, the reliability diagram with bin counts, the McNemar test and the Wilcoxon tests | Tables II, IV and V, Fig. 2, Sections IV-A and IV-B |
+| [`01_reproduce_paper_tables`](notebooks/2_revision/01_reproduce_paper_tables.ipynb) | Full-image scores, paired intervals, AUROC by image view, bin counts and first version of the reliability diagram, the McNemar test and the Wilcoxon tests | Tables II, IV and V, Fig. 2, Sections IV-A and IV-B |
 | [`02_dualview_gradcam`](notebooks/2_revision/02_dualview_gradcam.ipynb) | Grad-CAM for all three methods | Table VII |
 | [`03_spatial_baselines`](notebooks/2_revision/03_spatial_baselines.ipynb) | Baseline maps that ignore the image: uniform, centred Gaussian, average lesion mask | Table VII |
 | [`04_translated_mask_control`](notebooks/2_revision/04_translated_mask_control.ipynb) | Translated-mask control placed inside the ultrasound field | Section IV-B |
@@ -64,10 +64,11 @@ The revision notebooks read the models and predictions of the original study. Th
 | [`10_train_without_annotations`](notebooks/2_revision/10_train_without_annotations.ipynb) | DualView and Consistency trained with the field from notebook 09b | Table VIII |
 | [`12_duplicate_image_check`](notebooks/2_revision/12_duplicate_image_check.ipynb) | Search for duplicate images, with a visual review of the similar pairs | Section III-A |
 | [`13_duplicate_sensitivity`](notebooks/2_revision/13_duplicate_sensitivity.ipynb) | Scores without the one duplicate pair | Section III-A |
+| [`14_figure2_and_duplicate_check`](notebooks/2_revision/14_figure2_and_duplicate_check.ipynb) | Final version of Fig. 2, with the same data as notebook 01 and larger labels. Repeats the check of notebook 13 for the MCC and for all five seeds of notebook 08b | Fig. 2, Section III-A |
 
 The numbers match the names of the output files. Number 07 only collected files and number 11 only packed model files, so they are not included.
 
-Some notebooks read the outputs of others: 03 reads 02, 08 reads 06, 08b reads 06 and 08, 09b reads 09, 10 reads 05b and 09b, and 13 reads the outputs of 12 and of the earlier notebooks.
+Some notebooks read the outputs of others: 03 reads 02, 08 reads 06, 08b reads 06 and 08, 09b reads 09, 10 reads 05b and 09b, 13 reads the outputs of 12 and of the earlier notebooks, and 14 reads 01, 08b and 12.
 
 ## Results
 
@@ -75,10 +76,11 @@ The summary tables are in [`results/`](results/README.md), with the paper table 
 
 ## Saved outputs in the notebooks
 
-The outputs shown in the notebooks come from the authors' own runs on PU2756. The revision was run on 27 and 28 December 2026. After the runs, the text and layout of the notebooks were tidied and a few parts not used in the paper were removed. The calculations were not changed. One patient identifier written in notebook 00 was replaced by code that finds the same record, the only one with an empty mask.
+The outputs shown in the notebooks come from the authors' own runs on PU2756. The revision was run from 27 to 29 December 2026. After the runs, the text and layout of the notebooks were tidied and a few parts not used in the paper were removed. The calculations were not changed. One patient identifier written in notebook 00 was replaced by code that finds the same record, the only one with an empty mask.
 
 - Pictures that show scans or lesion masks are left out, because the dataset is not redistributed. This also applies to the average-mask plot in notebook 03.
 - Notebook 12 has no saved output, because its output shows scans and patient identifiers. Its counts are in [`12_summary.csv`](results/12_duplicate_images/12_summary.csv).
+- Notebook 14 has no saved output yet. Its results are listed in [`results/`](results/README.md).
 - Download messages, software warnings and the lines printed by removed code are left out.
 - Notebook 00 worked through one model at a time, so its outputs show the last execution of each step together with the combined results. Steps 1 and 3 have no saved output, because their printed summary was shortened afterwards.
 
@@ -100,7 +102,7 @@ PU2756_research/
 
 ## Running environment
 
-The notebooks were run in Google Colab with Python 3.13 and PyTorch 2.14.1. Training (00, 05, 05b, 06, 08, 08b and 10) and the notebooks 02, 04 and 04b use a GPU; 01, 03, 09, 09b, 12 and 13 run on a CPU. Notebook 00 comes first, because the others read its outputs. It trains or evaluates one model per execution of a run cell. Finished work is saved and skipped after a restart.
+The notebooks were run in Google Colab with Python 3.13 and PyTorch 2.14.1. Training (00, 05, 05b, 06, 08, 08b and 10) and the notebooks 02, 04 and 04b use a GPU; 01, 03, 09, 09b, 12, 13 and 14 run on a CPU. Notebook 00 comes first, because the others read its outputs. It trains or evaluates one model per execution of a run cell. Finished work is saved and skipped after a restart.
 
 The original study uses `timm` 1.0.19, where `timm.create_model("resnet18", pretrained=True)` loads `resnet18.a1_in1k`. GPU training is not exactly repeatable, so retrained models differ slightly.
 
