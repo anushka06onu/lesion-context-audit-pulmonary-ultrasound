@@ -102,9 +102,9 @@ PU2756_research/
 
 ## Running environment
 
-The notebooks were run in Google Colab with Python 3.13 and PyTorch 2.14.1. Training (00, 05, 05b, 06, 08, 08b and 10) and the notebooks 02, 04 and 04b use a GPU; 01, 03, 09, 09b, 12, 13 and 14 run on a CPU. Notebook 00 comes first, because the others read its outputs. It trains or evaluates one model per execution of a run cell. Finished work is saved and skipped after a restart.
+The notebooks were run in Google Colab. The revision used Python 3.13 and PyTorch 2.14.1, the versions in `requirements.txt`. The original study (notebook 00) was run earlier with PyTorch 2.11.0. Training (00, 05, 05b, 06, 08, 08b and 10) and the notebooks 02, 04 and 04b use a GPU; 01, 03, 09, 09b, 12, 13 and 14 run on a CPU. Notebook 00 comes first, because the others read its outputs. It trains or evaluates one model per execution of a run cell. Finished work is saved and skipped after a restart.
 
-The original study uses `timm` 1.0.19, where `timm.create_model("resnet18", pretrained=True)` loads `resnet18.a1_in1k`. GPU training is not exactly repeatable, so retrained models differ slightly.
+The original study uses `timm` 1.0.19, where `timm.create_model("resnet18", pretrained=True)` loads `resnet18.a1_in1k`. GPU training is not exactly repeatable, so retrained models give different scores. For example, the ECE of ERM was 0.0169 in the primary run and 0.0815 when seed 2026 was trained again (Section IV-D). This is why the paper reports five seeds.
 
 Trained model weights are not included in this repository. They are available from the authors on request.
 

@@ -3,6 +3,7 @@ message: If you use this code, please cite the paper.
 title: A Lesion–Context Audit of Grounding and Calibration in Pulmonary Ultrasound Classification
 type: software
 license: MIT
+repository-code: https://github.com/anushka06onu/lesion-context-audit-pulmonary-ultrasound
 authors:
   - family-names: Anushka
     given-names: Fateha Hossain
