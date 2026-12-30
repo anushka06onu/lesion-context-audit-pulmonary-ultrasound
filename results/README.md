@@ -68,7 +68,7 @@ Notebooks 05 and 05b.
 | [`05b_seed_metrics.csv`](05_five_seeds/05b_seed_metrics.csv) | Every seed, for both sets of ResNet-18 starting weights |
 | [`05b_seed_mean_sd.csv`](05_five_seeds/05b_seed_mean_sd.csv) | Means and SDs in Table VIII |
 | [`05b_seed_differences.csv`](05_five_seeds/05b_seed_differences.csv) | Seed counts in Table VIII and SDs in Sections IV-D and V |
-| [`05b_seed2026_beside_original.csv`](05_five_seeds/05b_seed2026_beside_original.csv) | Primary run beside the retrained seed 2026, Section IV-D |
+| [`05b_seed2026_beside_original.csv`](05_five_seeds/05b_seed2026_beside_original.csv) | Primary run beside the retrained seed 2026, with ECE and mean confidence, Section IV-D |
 
 ## `06_densenet121/`
 
@@ -157,4 +157,4 @@ Notebook 14.
 ## Not in this folder
 
 - **Table I:** it summarises related work and has no results from this study.
-- **Table III:** the published rows come from the cited SEED-Net paper.
+- **Table III:** the ConvNeXt-Tiny row comes from the cited dataset paper, and the other published rows come from the cited SEED-Net paper. The AUC values of the dataset paper in Section IV-A are also not in this folder.

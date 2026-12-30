@@ -10,7 +10,7 @@ The study trains three ResNet-18 configurations on the PU2756 pulmonary ultrasou
 
 ## Main findings
 
-- The models of the primary run (seed 2026) rank patients only modestly above chance (AUROC about 0.63 to 0.65). Retrained models and other architectures stayed between 0.62 and 0.68.
+- The models of the primary run (seed 2026) rank patients only modestly above chance (AUROC about 0.63 to 0.65). Retrained models and other architectures stayed between 0.62 and 0.68. The dataset authors report higher five-fold AUC, up to 0.695 for ConvNeXt-Tiny, with longer training (Section IV-A), so these models are not the strongest on PU2756.
 - One training run suggested that Consistency raises calibration error. Five seeds did not support this: mean ECE was 0.067 for ERM and 0.068 for Consistency.
 - With the original (`timm`) starting weights, Consistency placed more Grad-CAM peaks inside the lesion than ERM in all five seeds. The gain was absent with other ImageNet weights in ResNet-18, DenseNet-121 and EfficientNet-B0 (five seeds each).
 - When the ultrasound field was estimated without lesion masks, the Consistency gain was smaller (two of three seeds). The masking result remained.
@@ -80,7 +80,7 @@ The outputs shown in the notebooks come from the authors' own runs on PU2756. Th
 
 - Pictures that show scans or lesion masks are left out, because the dataset is not redistributed. This also applies to the average-mask plot in notebook 03.
 - Notebook 12 has no saved output, because its output shows scans and patient identifiers. Its counts are in [`12_summary.csv`](results/12_duplicate_images/12_summary.csv).
-- Notebook 14 has no saved output yet. Its results are listed in [`results/`](results/README.md).
+- Notebook 14 is shown without saved output. The results of the authors' run are listed in [`results/`](results/README.md).
 - Download messages, software warnings and the lines printed by removed code are left out.
 - Notebook 00 worked through one model at a time, so its outputs show the last execution of each step together with the combined results. Steps 1 and 3 have no saved output, because their printed summary was shortened afterwards.
 
